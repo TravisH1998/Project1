@@ -18,7 +18,8 @@
     "start:backend": "npm start -w backend",
     "start:frontend": "npm start -w frontend",
     "start:web": "npm start -w web",
-    "install:all": "npm install && npm install -w backend && npm install -w frontend && npm install -w web"
+    "install:all": "npm install && npm install -w backend && npm install -w frontend && npm install -w web",
+    "stripe:webhook": "bash scripts/stripe-webhook-dev.sh"
   },
   "devDependencies": {
     "concurrently": "^9.0.0"

@@ -1,6 +1,6 @@
 # Top-level Makefile for common workflows
 
-.PHONY: install dev dev-backend dev-frontend dev-web build build-frontend build-web start start-backend start-frontend start-web
+.PHONY: install dev dev-backend dev-frontend dev-web build build-frontend build-web start start-backend start-frontend start-web stripe-webhook
 
 install:
 	@npm install
@@ -40,3 +40,6 @@ start-frontend:
 
 start-web:
 	@npm run start:web
+
+stripe-webhook:
+	@npm run stripe:webhook
