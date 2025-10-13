@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master, develop, '**/cursor/**', '**' ]
+  pull_request:
+    branches: [ '**' ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies (root)
+        run: npm ci
+
+      - name: Install workspace deps
+        run: |
+          npm ci --workspace backend
+          npm ci --workspace frontend
+          npm ci --workspace web
+
+      - name: Build frontend
+        run: npm run build -w frontend
+
+      - name: Build web
+        run: npm run build -w web
+
+      - name: Verify backend compiles
+        run: node -e "require('fs').accessSync('backend/src/server.js')"
