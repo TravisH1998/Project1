@@ -8,7 +8,7 @@ This repository contains a complete framework for generating, validating, and bu
 
 ## What's Inside
 
-### [SaaS Strategy Framework](./SAAS_STRATEGY_FRAMEWORK.md)
+### [SaaS Strategy Framework](./SAAS_STRATEGY_FRAMEWORK.md) (Main Document)
 
 A comprehensive tool that helps you:
 - Generate and validate SaaS ideas
@@ -17,6 +17,15 @@ A comprehensive tool that helps you:
 - Plan go-to-market strategy and pricing
 - Define metrics and experiments
 - Build execution roadmaps
+
+### [Quick Reference Guide](./QUICK_REFERENCE.md) (Start Here)
+
+A condensed guide for rapid navigation:
+- 30-second overview of all 7 modes
+- Quick start checklist
+- Time budgets and decision framework
+- Red flags and success signals
+- Common mistakes to avoid
 
 ## Features
 
